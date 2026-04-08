@@ -1,0 +1,4 @@
+[
+  {"subject":"Refund issue","body":"Refund not received","label":"billing"},
+  {"subject":"Login error","body":"Cannot login","label":"technical"}
+]

@@ -1,0 +1,5 @@
+[
+  {"subject":"Refund and login issue","body":"Refund not received and cannot login","label":"billing"},
+  {"subject":"Security problem","body":"Account hacked and locked","label":"technical"},
+  {"subject":"Limited time offer","body":"Huge sale now","label":"spam"}
+]

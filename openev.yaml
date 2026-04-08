@@ -1,0 +1,16 @@
+name: emailops-openenv
+description: AI environment for email triage
+version: 1.0
+
+tasks:
+  - easy
+  - medium
+  - hard
+
+action_space:
+  action_type: [reply, ignore]
+  category: [billing, technical, other]
+
+reward:
+  type: continuous
+  range: [0.0, 1.0]

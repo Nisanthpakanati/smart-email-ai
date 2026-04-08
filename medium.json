@@ -1,0 +1,5 @@
+[
+  {"subject":"Charged twice","body":"Payment issue","label":"billing"},
+  {"subject":"App crash","body":"App crashes frequently","label":"technical"},
+  {"subject":"Discount offer","body":"Buy now","label":"spam"}
+]
